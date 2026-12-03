@@ -1,0 +1,4 @@
+# Optional: read the text inside detected elements (button labels, headings...)
+# so generated code uses real copy instead of placeholders. Enable with ENABLE_OCR=true.
+-r requirements.txt
+rapidocr-onnxruntime>=1.3

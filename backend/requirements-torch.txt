@@ -1,0 +1,5 @@
+# Optional: run a PyTorch `.pt` model directly, or export it to ONNX with
+#   python scripts/export_onnx.py models/best.pt
+# Heavy (PyTorch). Needs more than 512 MB RAM in production; prefer ONNX on free hosting.
+-r requirements.txt
+ultralytics>=8.2

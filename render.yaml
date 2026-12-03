@@ -1,0 +1,41 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+# Connect your GitHub repo on Render (New -> Blueprint) and it creates this service automatically.
+
+services:
+  - type: web
+    name: frameshift-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*'
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: ENVIRONMENT
+        value: production
+      # Direct download URL to your exported best.onnx (e.g. GitHub Release asset or Hugging Face URL)
+      - key: MODEL_URL
+        sync: false
+      # Exact Vercel frontend origin(s), comma-separated (no trailing slash), e.g. https://your-app.vercel.app
+      - key: CORS_ORIGINS
+        sync: false
+      # Optional: allow Vercel preview URLs, e.g. https://your-app-.*\.vercel\.app
+      - key: CORS_ORIGIN_REGEX
+        value: ""
+      - key: CONF_THRESHOLD
+        value: "0.25"
+      - key: IOU_THRESHOLD
+        value: "0.45"
+      - key: INFERENCE_THREADS
+        value: "2"
+      - key: MAX_CONCURRENT_INFERENCES
+        value: "1"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "30"
+      - key: ENABLE_OCR
+        value: "false"
+      - key: AUTH_SECRET
+        generateValue: true

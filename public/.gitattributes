@@ -1,0 +1,3 @@
+# Keep favicon assets as regular git files (not Git LFS).
+favicon.png -filter -diff -merge -text
+favicon.svg -filter -diff -merge -text

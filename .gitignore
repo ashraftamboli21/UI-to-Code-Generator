@@ -1,0 +1,26 @@
+node_modules/
+dist/
+build/
+.cache/
+.env*
+!.env.example
+!**/.env.example
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+
+# Python / FastAPI backend
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/*.pt
+backend/*.onnx
+backend/models/*.pt
+backend/models/*.onnx
+backend/models/*.part
+backend/data/

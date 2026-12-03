@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="fs-bg" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#fs-bg)" />
+  <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" stroke="#ffffff" stroke-opacity="0.22" />
+  <!-- Back shifted frame -->
+  <rect x="13" y="6.5" width="12.5" height="12.5" rx="3.2" fill="#ffffff" fill-opacity="0.24" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5" />
+  <!-- Front shifted frame -->
+  <rect x="6.5" y="13" width="12.5" height="12.5" rx="3.2" fill="#ffffff" />
+  <!-- Code shift chevron inside front frame -->
+  <path d="M11.3 16.4 L14.7 19.25 L11.3 22.1" stroke="#6d28d9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
