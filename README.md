@@ -1,6 +1,8 @@
 # Frameshift — Screenshot-to-Code Platform
 
 Turn UI screenshots into clean, responsive frontend code using a custom-trained **YOLO** UI element detector, an XY-cut layout engine, and a live interactive code & preview playground.
+<img width="1024" height="540" alt="image" src="https://github.com/user-attachments/assets/1f4897bb-6e8c-4ea2-b3bc-5c3c66d08255" />
+
 
 ## Features
 
@@ -124,6 +126,7 @@ cd backend && pytest tests -v
 npx tsc --noEmit
 npm run build
 ```
+<img width="1897" height="876" alt="Screenshot 2026-12-04 214420" src="https://github.com/user-attachments/assets/1cb1c298-39f0-42c7-8dbf-271730985c63" />
 
 ---
 
